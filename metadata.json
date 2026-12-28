@@ -1,0 +1,6 @@
+{
+  "name": "Gordi Vibe AI",
+  "description": "Ask am, transform am, vibe am — AI study tutor in English and Nigerian Pidgin, photo style transforms, motion previews, celebrity scenes, and fun AI creations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

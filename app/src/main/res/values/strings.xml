@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Gordi Vibe AI</string>
+    <string name="app_slogan">Ask am, transform am, vibe am</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="feature_ask_am_title">Ask Am</string>
+    <string name="feature_ask_am_desc">Step-by-step teacher in English &amp; Pidgin. Snap a question photo.</string>
+    <string name="feature_transform_pic_title">Transform Picture</string>
+    <string name="feature_transform_pic_desc">Royal, Studio, Cinematic &amp; Traditional styles</string>
+    <string name="feature_transform_video_title">Picture to Video</string>
+    <string name="feature_transform_video_slogan">Your Photo. Now In Motion.</string>
+    <string name="feature_transform_video_desc">Turn photos into smooth motion previews in 4 iconic styles</string>
+    <string name="feature_celebrity_title">Meet Celebrity</string>
+    <string name="feature_celebrity_desc">Step into a blue-carpet VIP celebrity photo scene</string>
+    <string name="feature_vibe_am_title">Vibe Am</string>
+    <string name="feature_vibe_am_desc">Fun AI posters, flyers, hype captions &amp; campus quotes</string>
+
+    <string name="firebase_preview_notice">Sample preview — live Gemini AI requires Firebase AI Logic.</string>
+    <string name="firebase_preview_notice_short">Sample Mode · Requires Firebase</string>
+    <string name="cd_app_logo">Gordi Vibe AI logo</string>
+    <string name="cd_hero_banner">Gordi Vibe AI shiny blue crystal banner</string>
+    <string name="cd_upload_photo">Upload photo</string>
+    <string name="cd_send_message">Send question</string>
+    <string name="cd_clear_chat">Clear chat</string>
+    <string name="cd_copy_answer">Copy answer</string>
+    <string name="cd_remove_photo">Remove selected photo</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_save">Save to creations</string>
+    <string name="cd_delete">Delete creation</string>
+    <string name="cd_play_pause">Play or pause motion preview</string>
+    <string name="cd_replay">Replay motion preview</string>
+</resources>
